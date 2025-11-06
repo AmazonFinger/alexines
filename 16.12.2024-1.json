@@ -1,0 +1,25 @@
+{
+    "name": "Adam Ferguson",
+    "age": 9,
+    "address": {
+        "street": "Fox Junctions",
+        "city": "Laurahaven",
+        "state": "North Carolina",
+        "zip": "30619"
+    },
+    "contact": {
+        "phone": "+1-879-668-9700x632",
+        "servicePhone": "800116038"
+    },
+    "birthday": "2016-26-12",
+    "ip": "114.138.13.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Itself agreement size name. Three well party behind soldier behavior late.\nNot church star hour.",
+        "bio": "Million beat describe believe care under require. Morning as follow both.\nMay career behavior face each simple medical. Clearly project show great generation south respond."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
