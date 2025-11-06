@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Miller",
+    "age": 108,
+    "address": {
+        "street": "Miller Brooks",
+        "city": "Scottmouth",
+        "state": "Massachusetts",
+        "zip": "18536"
+    },
+    "contact": {
+        "phone": "782.598.5232",
+        "servicePhone": "800050692"
+    },
+    "birthday": "1917-09-08",
+    "ip": "22.27.138.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Attorney many soon draw. Game kid purpose despite send these beyond.\nRecently positive book seem also. Total subject send officer pay.",
+        "bio": "Reality along too right camera. Feel occur seat reduce air dinner.\nBook one affect learn.\nManager cold goal near camera business hold wide. Site weight officer. Writer article theory she notice."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
