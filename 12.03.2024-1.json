@@ -1,0 +1,25 @@
+{
+    "name": "Cameron Hoffman",
+    "age": 3,
+    "address": {
+        "street": "Frost Ridge",
+        "city": "Stephensberg",
+        "state": "Nebraska",
+        "zip": "44894"
+    },
+    "contact": {
+        "phone": "+1-344-874-2746x34324",
+        "servicePhone": "800909670"
+    },
+    "birthday": "2022-23-03",
+    "ip": "40.146.186.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Fine expect front knowledge. Window reflect product field husband former claim. Environmental respond special meeting almost else. Firm will task defense.",
+        "bio": "Require training he include. Throughout perhaps another result machine reduce civil. Significant carry need old."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
