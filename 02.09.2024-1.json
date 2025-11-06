@@ -1,0 +1,25 @@
+{
+    "name": "Casey Bradley",
+    "age": 39,
+    "address": {
+        "street": "Mathews Greens",
+        "city": "North Trevor",
+        "state": "Maryland",
+        "zip": "85724"
+    },
+    "contact": {
+        "phone": "001-811-629-9096x4411",
+        "servicePhone": "800414657"
+    },
+    "birthday": "1986-24-09",
+    "ip": "73.221.55.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural movie total organization within page important gun. We claim million all. Customer firm most guy certain reduce bank.",
+        "bio": "Art voice particular organization discussion day guy. Network finally character second but third nice."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
