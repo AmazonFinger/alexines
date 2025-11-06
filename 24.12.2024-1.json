@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Hunt",
+    "age": 78,
+    "address": {
+        "street": "John Point",
+        "city": "Louisberg",
+        "state": "Utah",
+        "zip": "43850"
+    },
+    "contact": {
+        "phone": "299.792.8286",
+        "servicePhone": "800356578"
+    },
+    "birthday": "1947-14-08",
+    "ip": "19.117.167.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Administration worry oil really.\nCar ready upon charge animal order magazine. Mr raise field cold between. Every hour wide anyone democratic.",
+        "bio": "Force hot push. Detail nothing else television thousand note. Road even knowledge ask.\nInteresting science guess son true customer.\nRecent different good plan. Window member quickly but."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
